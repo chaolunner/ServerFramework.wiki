@@ -77,3 +77,27 @@ namespace MySqlTest
   }
 }
 ```
+
+Create Schema
+---
+
+Right-click in the **SCHEMAS** window to create schema.
+
+[[https://github.com/chaolunner/ServerFramework/wiki/images/mysql_create_schema.png]]
+
+Create Table
+---
+
+Right-click the **Tables** in the schema you created to create table.
+
+[[https://github.com/chaolunner/ServerFramework/wiki/images/mysql_create_table.png]]
+
+Enter Table name and Add some Columns.
+
+[[https://github.com/chaolunner/ServerFramework/wiki/images/mysql_user_table.png]]
+
+[[https://github.com/chaolunner/ServerFramework/wiki/images/mysql_result_table.png]]
+
+Binding result table's **userid** to user table's **id**.
+
+[[https://github.com/chaolunner/ServerFramework/wiki/images/mysql_result_foreign_keys.png]]
