@@ -108,3 +108,17 @@ Change Password
 - `cd C:\Program Files\MySQL\MySQL Server 8.0\bin`
 - `mysql -u root -p` Enter you old password.
 - `ALTER USER 'root'@'localhost' IDENTIFIED BY 'root-password';` Replace **root-password** to you new password.
+
+Export Data
+---
+
+[[https://github.com/chaolunner/ServerFramework/wiki/images/mysql_data_export.png]]
+
+[[https://github.com/chaolunner/ServerFramework/wiki/images/mysql_data_export_settings.png]]
+
+Import Data
+---
+
+[[https://github.com/chaolunner/ServerFramework/wiki/images/mysql_data_import.png]]
+
+[[https://github.com/chaolunner/ServerFramework/wiki/images/mysql_data_import_settings.png]]
