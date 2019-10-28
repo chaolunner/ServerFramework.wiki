@@ -101,3 +101,10 @@ Enter Table name and Add some Columns.
 Binding result table's **userid** to user table's **id**.
 
 [[https://github.com/chaolunner/ServerFramework/wiki/images/mysql_result_foreign_keys.png]]
+
+Change Password
+---
+
+- `cd C:\Program Files\MySQL\MySQL Server 8.0\bin`
+- `mysql -u root -p` Enter you old password.
+- `ALTER USER 'root'@'localhost' IDENTIFIED BY 'root-password';` Replace **root-password** to you new password.
