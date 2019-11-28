@@ -1,3 +1,14 @@
+Add Common to ServerFramework
+---
+
+- Right-click ServerFramework Project and Select Add -> Reference.
+
+  [[https://github.com/chaolunner/ServerFramework/wiki/images/add_reference.png]]
+
+- Add Common Project.
+
+  [[https://github.com/chaolunner/ServerFramework/wiki/images/reference_common_project.png]]
+
 Export Common dll
 ---
 
