@@ -3,6 +3,42 @@ New Server Project
 
 Open the Visual Studio and Create a new project, select **Console App (.Net Framework)**.
 
+Add Common Submodule to Server and Client Project.
+---
+
+[Server] `git submodule add https://github.com/chaolunner/Common.git Common`.
+
+[Client] `git submodule add https://github.com/chaolunner/UnityFramework.git Assets/UnityFramework`. (I suggest you use this framework instead of using it directly, unless you know it well enough.)
+
+
+Add Common to ServerFramework
+---
+
+- Right-click ServerFramework Project and Select Add -> Reference.
+
+  [[https://github.com/chaolunner/ServerFramework/wiki/images/add_reference.png]]
+
+- Add Common Project.
+
+  [[https://github.com/chaolunner/ServerFramework/wiki/images/reference_common_project.png]]
+
+[pre-code generation section](https://github.com/neuecc/MessagePack-CSharp#aot)
+---
+
+**Do this before building!**
+
+- cmd `cd <project root path>`.
+  
+- run `dotnet mpc -i ../Assets -o MessagePackGenerated`.
+
+  [[https://github.com/chaolunner/ServerFramework/wiki/images/message_pack_code_generation.png]]
+
+Please refer to the title link about **dotnet**.
+
+In Unity, you can use MessagePack CodeGen windows at Windows -> MessagePack -> CodeGenerator.
+
+Currently this tool is experimental and I didn't successfully use this tool to generate code.
+
 Quick Custom Server
 ---
 
@@ -25,6 +61,10 @@ Quick Custom Server
 - ControllerManager - The core of handling client requests.
 
 - IInput - Interface for lockstep.
+
+  **We use MessagePack to optimize the size of message, so whenever we create a new Input class inherited from IInput, we need to add an UnionAttribute to IInput interface and redo pre-code generation.**
+
+  [[https://github.com/chaolunner/ServerFramework/wiki/images/message_pack_union_attribute.png]]
 
   - Use Fix64 replace float.
 
