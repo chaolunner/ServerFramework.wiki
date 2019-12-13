@@ -77,3 +77,20 @@ Quick Custom Server
   - Use SRandom replace UnityEngine.Random.
 
 - LockstepController - The core of handling lockstep.
+
+Start Server
+---
+
+- Run Server in visual studio
+
+  [[https://github.com/chaolunner/ServerFramework/wiki/images/run_server_in_vs.png]]
+
+- Build and Run Server
+
+  Right-click **ServerFramework** and select **Build**.
+
+  [[https://github.com/chaolunner/ServerFramework/wiki/images/build_server.png]]
+
+  Below is the address of the built executable.
+
+  [[https://github.com/chaolunner/ServerFramework/wiki/images/build_server_path.png]]
