@@ -39,7 +39,35 @@ In Unity, you can use MessagePack CodeGen windows at Windows -> MessagePack -> C
 
 [[https://github.com/chaolunner/ServerFramework/wiki/images/message_pack_code_generator_window.png]]
 
-Quick Custom Server
+Start Server
+---
+
+- Run Server in visual studio
+
+  [[https://github.com/chaolunner/ServerFramework/wiki/images/run_server_in_vs.png]]
+
+- Build and Run Server
+
+  Right-click **ServerFramework** and select **Build**.
+
+  [[https://github.com/chaolunner/ServerFramework/wiki/images/build_server.png]]
+
+  Below is the address of the built executable.
+
+  [[https://github.com/chaolunner/ServerFramework/wiki/images/build_server_path.png]]
+
+Server configurable items (configured in the project's **App.config**)
+---
+
+- ip = server address
+
+- port = server port
+
+- mode = protocol type (Tcp / Udp)
+
+[[https://github.com/chaolunner/ServerFramework/wiki/images/app_config_settings.png]]
+
+Server User Manual
 ---
 
 - Program - Application entry point.
@@ -60,7 +88,7 @@ Quick Custom Server
 
 - ControllerManager - The core of handling client requests.
 
-- IInput - Interface for lockstep.
+- IInput - Interface ued to lockstep.
 
   **We use MessagePack to optimize the size of message, so whenever we create a new Input class inherited from IInput, we need to add an UnionAttribute to IInput interface and redo pre-code generation.**
 
@@ -76,21 +104,16 @@ Quick Custom Server
 
   - Use SRandom replace UnityEngine.Random.
 
+- ISession - Interface used to transmission protocol.
+
+  - TcpSession: Data transmission using TCP protocol.
+
+  - KcpSession: Data transmission using Udp protocol.
+
+- IAsyncReceive - Interface used to async receive data from a socket.
+
+  - AsyncReceive: General async receive class.
+
+  - MessageAsyncReceive: Write the received data to the async receive class of the **Message** class.
+
 - LockstepController - The core of handling lockstep.
-
-Start Server
----
-
-- Run Server in visual studio
-
-  [[https://github.com/chaolunner/ServerFramework/wiki/images/run_server_in_vs.png]]
-
-- Build and Run Server
-
-  Right-click **ServerFramework** and select **Build**.
-
-  [[https://github.com/chaolunner/ServerFramework/wiki/images/build_server.png]]
-
-  Below is the address of the built executable.
-
-  [[https://github.com/chaolunner/ServerFramework/wiki/images/build_server_path.png]]
