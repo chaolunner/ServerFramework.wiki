@@ -22,14 +22,15 @@ Add Common to ServerFramework
 
   [[https://github.com/chaolunner/ServerFramework/wiki/images/reference_common_project.png]]
 
-[pre-code generation section](https://github.com/neuecc/MessagePack-CSharp#aot)
+[pre-code generation section](https://github.com/neuecc/MessagePack-CSharp#aot-code-generation-to-support-unityxamarin)
 ---
 
 **Do this before building!**
 
+- download [.NET Core 3 Runtime](https://dotnet.microsoft.com/download)
+- cmd `dotnet tool install --global MessagePack.Generator`
 - cmd `cd <project root path>`.
-  
-- run `dotnet mpc -i ../Assets -o MessagePackGenerated`.
+- cmd `dotnet mpc -i ../Assets -o MessagePackGenerated`.
 
   [[https://github.com/chaolunner/ServerFramework/wiki/images/message_pack_code_generation.png]]
 
